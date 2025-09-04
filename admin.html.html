@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل أطباء الرمادي - لوحة التحكم</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- الشريط الجانبي -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-stethoscope"></i> دليل الأطباء</h2>
+                <p>لوحة تحكم المسؤول</p>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> لوحة التحكم</a></li>
+                <li><a href="#"><i class="fas fa-user-md"></i> إدارة الأطباء</a></li>
+                <li><a href="#"><i class="fas fa-clock"></i> طلبات الانتظار</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> الإعدادات</a></li>
+                <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> العودة للموقع</a></li>
+            </ul>
+        </div>
+
+        <!-- المحتوى الرئيسي -->
+        <div class="main-content">
+            <div class="header">
+                <h1>لوحة تحكم المسؤول</h1>
+                <div class="user-info">
+                    <span>مرحباً، المسؤول</span>
+                    <img src="https://ui-avatars.com/api/?name=المسؤول&background=3498db&color=fff" alt="صورة المستخدم">
+                </div>
+            </div>
+
+            <!-- إحصائيات سريعة -->
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <div class="stat-icon icon-doctor">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="stat-text">
+                        <h3 id="totalDoctors">0</h3>
+                        <p>إجمالي الأطباء</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-pending">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-text">
+                        <h3 id="pendingDoctors">0</h3>
+                        <p>في انتظار المراجعة</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-approved">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-text">
+                        <h3 id="approvedDoctors">0</h3>
+                        <p>تم الموافقة عليهم</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon icon-deleted">
+                        <i class="fas fa-trash"></i>
+                    </div>
+                    <div class="stat-text">
+                        <h3 id="deletedDoctors">0</h3>
+                        <p>تم حذفهم</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- أزرار التصفية -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="pending">في الانتظار</button>
+                <button class="filter-btn" data-filter="approved">تم الموافقة</button>
+            </div>
+
+            <!-- جدول البيانات -->
+            <div class="data-table">
+                <div class="table-header">
+                    <h2>قائمة الأطباء</h2>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="adminSearch" placeholder="بحث عن
